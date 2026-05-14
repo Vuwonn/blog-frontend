@@ -6,15 +6,15 @@ import { Metadata } from 'next';
  */
 
 export const siteConfig = {
-  name: 'Lumina Blog',
-  description: 'A premium space for ideas that illuminate. Deep dives into technology, design, and productivity.',
-  url: 'https://lumina-blog.vercel.app', // Should be updated to actual URL
-  ogImage: 'https://picsum.photos/seed/lumina/1200/630',
+  name: 'TechBato',
+  description: 'A premium space for ideas. Deep dives into technology, design, and productivity.',
+  url: 'https://techbato.vercel.app', // Should be updated to actual URL
+  ogImage: 'https://picsum.photos/seed/techbato/1200/630',
   links: {
-    twitter: 'https://twitter.com/lumina',
-    github: 'https://github.com/lumina',
+    twitter: 'https://twitter.com/techbato',
+    github: 'https://github.com/techbato',
   },
-  author: 'Lumina Editorial Team',
+  author: 'TechBato Editorial Team',
 };
 
 interface SEOProps {
@@ -38,7 +38,7 @@ export function constructMetadata({
 }: SEOProps = {}): Metadata {
   const fullTitle = title 
     ? `${title} | ${siteConfig.name}` 
-    : `${siteConfig.name} | Illuminate Your Thoughts`;
+    : `${siteConfig.name} | Deep Dives into Tech`;
 
   return {
     title: fullTitle,
@@ -65,7 +65,7 @@ export function constructMetadata({
       title: fullTitle,
       description,
       images: [image],
-      creator: '@lumina',
+      creator: '@techbato',
     },
     icons: {
       icon: '/favicon.ico',

@@ -4,7 +4,7 @@ import { siteConfig } from '@/lib/seo';
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: siteConfig.name,
-    short_name: 'Lumina',
+    short_name: 'TechBato',
     description: siteConfig.description,
     start_url: '/',
     display: 'standalone',

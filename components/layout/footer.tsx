@@ -1,8 +1,3 @@
-/**
- * @file components/layout/footer.tsx
- * @description The site footer with social links and navigation.
- */
-
 import Link from 'next/link';
 import { Github, Twitter, Linkedin, Mail, Zap } from 'lucide-react';
 
@@ -14,7 +9,7 @@ export function Footer() {
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-2">
               <Zap className="h-6 w-6 text-primary" />
-              <span className="text-xl font-bold heading-display tracking-tighter">LUMINA</span>
+              <span className="text-xl font-bold heading-display tracking-tighter">TECHBATO</span>
             </Link>
             <p className="text-sm text-muted-foreground leading-relaxed text-balance">
               Illuminating the digital frontier with curated insights on the future of design and technology.
@@ -53,7 +48,7 @@ export function Footer() {
           </div>
 
           <div className="space-y-4">
-            <h4 className="font-semibold">Join the Lumina List</h4>
+            <h4 className="font-semibold">Join the TechBato List</h4>
             <p className="text-sm text-muted-foreground">Get the latest deep dives delivered straight to your inbox.</p>
             <form className="flex gap-2">
               <input 
@@ -70,7 +65,7 @@ export function Footer() {
         
         <div className="mt-12 pt-8 border-t flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-xs text-muted-foreground">
-            © {new Date().getFullYear()} Lumina Blog. All rights reserved.
+            © {new Date().getFullYear()} TechBato Blog. All rights reserved.
           </p>
           <div className="flex items-center gap-6 text-xs text-muted-foreground">
             <Link href="#" className="hover:text-foreground">Sitemap</Link>

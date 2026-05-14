@@ -1,6 +1,6 @@
 /**
  * @file app/about/page.tsx
- * @description About page for Lumina Blog.
+ * @description About page for TechBato.
  */
 
 import { Navbar } from '@/components/layout/navbar';
@@ -32,7 +32,7 @@ export default function AboutPage() {
                 WE ILLUMINATE <br /> THE FUTURE.
               </h1>
               <p className="text-xl md:text-2xl text-muted-foreground leading-relaxed">
-                Lumina is a community-driven platform dedicated to exploring the intersection of technology, design, and human potential. We believe that clarity is the ultimate luxury in a world of digital noise.
+                TechBato is a community-driven platform dedicated to exploring the intersection of technology, design, and human potential. We believe that clarity is the ultimate luxury in a world of digital noise.
               </p>
             </div>
           </div>

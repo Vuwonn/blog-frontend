@@ -37,7 +37,7 @@ export function Navbar() {
             <div className="bg-primary p-1.5 rounded-lg transition-transform group-hover:scale-110">
               <Zap className="h-5 w-5 text-primary-foreground fill-current" />
             </div>
-            <span className="text-xl font-bold heading-display tracking-tighter">LUMINA</span>
+            <span className="text-xl font-bold heading-display tracking-tighter">TECHBATO</span>
           </Link>
 
           <nav className="hidden md:flex items-center gap-1">

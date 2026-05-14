@@ -76,7 +76,7 @@ export default function LoginPage() {
                 <Mail className="absolute left-4 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
                 <Input 
                   {...register('email')}
-                  placeholder="admin@lumina.com"
+                  placeholder="admin@techbato.com"
                   className="pl-12 h-14 rounded-2xl bg-secondary/30 border-none focus-visible:ring-primary font-bold"
                 />
               </div>

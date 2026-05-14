@@ -17,7 +17,9 @@ import { useSearchParams } from 'next/navigation';
 import { useCategories } from '@/hooks/use-categories';
 import { Category } from '@/types/blog';
 
-export default function BlogPage() {
+import { Suspense } from 'react';
+
+function BlogContent() {
   const { posts, isLoading: postsLoading } = usePosts();
   const { categories, isLoading: categoriesLoading } = useCategories();
   const searchParams = useSearchParams();
@@ -153,5 +155,17 @@ export default function BlogPage() {
 
       <Footer />
     </div>
+  );
+}
+
+export default function BlogPage() {
+  return (
+    <Suspense fallback={
+      <div className="flex items-center justify-center min-h-screen">
+        <Loader2 className="h-8 w-8 animate-spin text-primary" />
+      </div>
+    }>
+      <BlogContent />
+    </Suspense>
   );
 }
